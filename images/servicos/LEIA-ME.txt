@@ -1,0 +1,20 @@
+FOTOS DOS SERVIÇOS — BARBEARIA DETALHE
+
+Coloque nesta pasta uma foto para cada serviço, usando estes nomes de arquivo:
+- corte-simples.jpg
+- corte-disfarçado.jpg
+- corte-tesoura.jpg
+- corte-barba.jpg
+- corte-cavanhaque.jpg
+- corte-sobrancelha-bigode.jpg
+- corte-tinta-preta.jpg
+- corte-reflexo.jpg
+- corte-nevou.jpg
+- corte-colorimetria.jpg
+- hidratacao.jpg
+- limpeza-pele.jpg
+- limpeza-nasal.jpg
+- sobrancelha.jpg
+
+As fotos são opcionais por enquanto. Se um arquivo ainda não existir, o cartão continua funcionando e a imagem fica oculta.
+Formato recomendado: JPG, imagem quadrada, de preferência 600 x 600 px.

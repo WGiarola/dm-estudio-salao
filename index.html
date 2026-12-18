@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0b0b0b">
-    <title>Agendamento | D&M Estúdio</title>
+    <title>Barbearia Detalhe | Agendamento</title>
 
     <style>
         @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
@@ -19,9 +19,9 @@
             --text: #f4f1eb;
             --muted: #a6a29a;
             --muted-2: #706d67;
-            --gold: #d8bf91;
-            --gold-strong: #e4cda2;
-            --gold-soft: rgba(216, 191, 145, .12);
+            --gold: #B7ff00;
+            --gold-strong: #C5FF45;
+            --gold-soft: rgba(183, 255, 0, .12);
             --success: #8bc9a1;
             --danger: #e48d8d;
             --warning: #dfbb76;
@@ -57,6 +57,7 @@
             position: sticky;
             top: 0;
             height: 100vh;
+            overflow-y: auto;
             padding: 58px 52px;
             display: flex;
             flex-direction: column;
@@ -287,7 +288,10 @@
 
         .professional {
             position: relative;
-            min-height: 92px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            min-height: 100px;
             padding: 18px;
             overflow: hidden;
             text-align: left;
@@ -309,11 +313,35 @@
             box-shadow: inset 0 0 0 1px rgba(216,191,145,.08);
         }
 
+        .professional-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 4px;
+        }
+
         .professional-name {
             display: block;
             margin-bottom: 7px;
             font-family: "Playfair Display", serif;
             font-size: 20px;
+        }
+
+        .professional-photo-wrap {
+            width: 64px;
+            height: 64px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid var(--gold);
+        }
+
+        .professional-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transform: scale(1.35);
         }
 
         .professional-role {
@@ -770,7 +798,287 @@
                 width: calc(100vw - 32px);
             }
         }
-    </style>
+        /* GALERIA DE IMAGENS - BARBEARIA DETALHE */
+.brand-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+.brand-logo {
+    grid-column: 1 / -1;
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+    display: block;
+}
+
+.brand-photo {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid rgba(183, 255, 0, .25);
+}
+
+@media (max-width: 640px) {
+    .brand-gallery {
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .brand-logo {
+        height: 85px;
+    }
+
+    .brand-photo {
+        height: 130px;
+    }
+}
+/* CARTÕES DE SERVIÇOS — BARBEARIA DETALHE */
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.service-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    padding: 14px;
+    background: #151515;
+    border: 1px solid rgba(183, 255, 0, 0.25);
+    border-radius: 16px;
+    transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.service-card:hover {
+    border-color: rgba(183, 255, 0, 0.7);
+    transform: translateY(-2px);
+}
+
+.service-card-image {
+    display: block;
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #242424;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.service-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.service-card h3 {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.service-card-price {
+    color: #B7FF00;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.service-card-duration {
+    color: #b5b5b5;
+    font-size: 13px;
+    margin: 0;
+}
+
+.service-card-button {
+    min-width: 88px;
+    background: #B7FF00;
+    color: #111111;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.12s ease, filter 0.12s ease, background 0.12s ease;
+}
+
+.service-card-button:hover {
+    background: #C5FF45;
+}
+
+.service-card-button:active {
+    transform: scale(0.98);
+    filter: brightness(0.92);
+}
+
+@media (max-width: 480px) {
+    .service-card {
+        grid-template-columns: 64px minmax(0, 1fr);
+        gap: 11px;
+        padding: 12px;
+    }
+
+    .service-card-image {
+        width: 64px;
+        height: 64px;
+    }
+
+    .service-card-button {
+        grid-column: 2;
+        justify-self: start;
+        min-width: 112px;
+        margin-top: 3px;
+    }
+}
+
+/* Mantém o campo interno funcionando, mas esconde o menu antigo */
+.field:has(#servicoSelecionado) label,
+.field:has(#servicoSelecionado) #servicoSelecionado {
+    display: none;
+}
+/* AJUSTES COMPACTOS PARA CELULAR */
+@media (max-width: 640px) {
+    .brand-panel section {
+        margin-top: 16px !important;
+        padding: 14px !important;
+        border-radius: 14px !important;
+    }
+
+    .brand-panel section h2 {
+        font-size: 18px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .brand-panel section p {
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+        margin: 8px 0 !important;
+    }
+
+    .brand-panel section iframe {
+        height: 110px !important;
+        margin-top: 8px !important;
+    }
+
+    .brand-panel section a {
+        padding: 10px !important;
+        font-size: 13px !important;
+    }
+}    
+/* INSTAGRAM — FAIXA COMPACTA */
+.instagram-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 8px;
+    padding: 4px 0;
+    border-top: 1px solid rgba(183, 255, 0, .2);
+}
+
+.instagram-card span {
+    color: #aaa;
+    font-size: 10px;
+}
+
+.instagram-card strong {
+    color: #B7FF00;
+    font-size: 10px;
+}
+
+.instagram-card a {
+    color: #B7FF00;
+    font-size: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+/* ORDEM DOS ELEMENTOS NO CELULAR */
+@media (max-width: 640px) {
+    .page {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .brand-panel {
+        display: contents;
+    }
+
+    .brand-panel > div:first-child {
+        order: 1;
+    }
+
+    .booking-area {
+        order: 2;
+    }
+
+    .brand-panel > section:not(.instagram-card) {
+        order: 3;
+    }
+
+    .brand-panel > .instagram-card {
+        order: 4;
+    }
+        .brand-panel > .brand-footer {
+        order: 5;
+    }
+}
+.selected-service-summary {
+    background: linear-gradient(145deg, #1b1b1b, #111);
+    border: 1px solid rgba(183, 255, 0, 0.28);
+    border-radius: 14px;
+    padding: 18px;
+    margin: 20px 0;
+}
+
+.summary-label {
+    display: block;
+    color: #B7FF00;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.selected-service-summary h3 {
+    color: #fff;
+    font-size: 18px;
+    margin: 0 0 14px;
+}
+
+.summary-details {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #bbb;
+    font-size: 14px;
+}
+
+.summary-details strong {
+    color: #B7FF00;
+}
+
+.selected-service-summary p {
+    color: #999;
+    font-size: 12px;
+    margin: 14px 0 0;
+}
+
+</style>
 </head>
 
 <body>
@@ -778,25 +1086,68 @@
 
     <aside class="brand-panel">
         <div>
+            <div class="brand-gallery">
+    <img src="images/logo-detalhe.jpeg" alt="Logo Barbearia Detalhe" class="brand-logo">
+    <img src="images/fachada.jpeg" alt="Fachada da Barbearia Detalhe" class="brand-photo">
+    <img src="images/interior.jpeg" alt="Interior da Barbearia Detalhe" class="brand-photo">
+</div>
             <p class="eyebrow">Experiência de beleza</p>
-            <h1 class="brand">D&M <span>Estúdio</span></h1>
+            <h1 class="brand">BARBEARIA <span>DETALHE</span></h1>
             <p class="brand-description">
-                Um atendimento pensado para você. Escolha sua profissional,
-                encontre o melhor horário e confirme sua visita de forma simples.
+                <p class="brand-description">
+                    Mais que uma barbearia, uma experiência de estilo.
+                    Escolha seu serviço, encontre seu horário e deixe cada detalhe por nossa conta.
+                </p>
             </p>
 
             <div class="brand-line"></div>
 
             <ul class="trust-list">
-                <li>Atendimento personalizado</li>
-                <li>Horários atualizados em tempo real</li>
-                <li>Confirmação pelo WhatsApp</li>
+                <li>✂ Cortes com precisão e estilo</li>
+                <li>✦ Atendimento com hora marcada</li>
+                <li>✓ Confirmação pelo WhatsApp</li>
             </ul>
         </div>
 
+        <section
+            style="background:#111; border:1px solid rgba(183,255,0,.3); border-radius:18px; padding:28px; margin:40px auto; max-width:1100px; color:#fff; font-family:Arial,sans-serif;">
+            <h2 style="margin-top:0; color:#B7FF00;">📍 Onde estamos</h2>
+        
+            <p style="line-height:1.7; color:#ccc;">
+                <strong>Barbearia Detalhe</strong><br>
+                Avenida Ministro Ary Franco, nº 109 – Bangu<br>
+                Rio de Janeiro – RJ<br>
+                CEP: 21862-005
+            </p>
+        
+            <p style="color:#ccc;">
+                <strong>Referência:</strong> em frente ao Supermercado Guanabara.
+            </p>
+        
+            <iframe
+                src="https://maps.google.com/maps?q=Avenida%20Ministro%20Ary%20Franco%2C%20109%2C%20Bangu%2C%20Rio%20de%20Janeiro%2C%20RJ&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="150" style="border:0; border-radius:12px; margin-top:12px;" loading="lazy" allowfullscreen>
+            </iframe>
+        
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Avenida+Ministro+Ary+Franco+109+Bangu+Rio+de+Janeiro+RJ"
+                target="_blank" rel="noopener"
+                style="display:block; text-align:center; background:#B7FF00; color:#111; padding:15px; border-radius:10px; font-weight:bold; text-decoration:none; margin-top:18px;">
+                Como chegar
+            </a>
+        </section>
+
+        <section class="instagram-card">
+            <span>Acompanhe no Instagram</span>
+            <strong>@mysaeldetalhe</strong>
+            <a href="https://www.instagram.com/mysaeldetalhe/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Ver perfil ↗
+            </a>
+        </section>
         <div class="brand-footer">
-            D&M Estúdio<br>
-            Beleza & cuidado
+            BARBEARIA DETALHE<br>
+            ESTILO • CONFIANÇA • DETALHES
         </div>
     </aside>
 
@@ -840,24 +1191,25 @@
             <div class="step" id="stepProfessional">
                 <div class="step-head">
                     <div>
-                        <h2 class="step-title">Quem você deseja atender?</h2>
-                        <p class="step-subtitle">Escolha sua profissional.</p>
+                        <h2 class="step-title">Escolha seu atendimento</h2>
+                        <p class="step-subtitle">O Mysael está pronto para atender você.</p>
                     </div>
-                    <span class="required">Obrigatório</span>
+                    
                 </div>
 
                 <div class="professional-grid">
-                    <button type="button" class="professional" data-profissional="Daiza">
+                    <button type="button" class="professional" data-profissional="Mysael">
                         <span class="professional-check">✓</span>
-                        <span class="professional-name">Daiza</span>
-                        <span class="professional-role">Profissional de beleza</span>
+                        <div class="professional-photo-wrap">
+                            <img src="images/foto-barbeiro.jpeg" alt="Mysael" class="professional-photo">
+                        </div>
+                        <div class="professional-info">
+                            <span class="professional-name">Mysael</span>
+                            <span class="professional-role">Barbeiro profissional</span>
+                        </div>
                     </button>
 
-                    <button type="button" class="professional" data-profissional="Marina">
-                        <span class="professional-check">✓</span>
-                        <span class="professional-name">Marina</span>
-                        <span class="professional-role">Profissional de beleza</span>
-                    </button>
+                    
                 </div>
             </div>
 
@@ -873,8 +1225,9 @@
                 <div class="field">
                     <label for="servicoSelecionado">Procedimento</label>
                     <select id="servicoSelecionado" disabled>
-                        <option value="">Selecione uma profissional primeiro</option>
+                        <option value="">Selecione um profissional primeiro</option>
                     </select>
+                    <div id="serviceCards" class="service-cards"></div>
                 </div>
             </div>
 
@@ -887,10 +1240,22 @@
                     </div>
                 </div>
 
+                <div class="selected-service-summary">
+                    <span class="summary-label">SEU ATENDIMENTO</span>
+                    <h3 id="scheduleServiceName">Serviço selecionado</h3>
+
+                    <div class="summary-details">
+                        <span>Valor: <strong id="scheduleServicePrice">—</strong></span>
+                        <span>Duração: <strong id="scheduleServiceDuration">—</strong></span>
+                    </div>
+
+                    <p>Escolha abaixo a data e o horário desejados.</p>
+                </div>
+
                 <div id="loadingSchedule" class="loading hidden">Buscando horários disponíveis...</div>
 
                 <div id="scheduleEmpty" class="empty-state hidden">
-                    Nenhum horário disponível para esta profissional no momento.
+                    Nenhum horário disponível para este profissional no momento.
                     Tente novamente mais tarde.
                 </div>
 
@@ -1010,22 +1375,22 @@
 
 <script>
     /*
-     * D&M ESTÚDIO
+     * BARBEARIA DETALHE
      * Página pública de agendamento
      *
      * Mantida compatível com:
      * - servicos
      * - horarios_livres
      * - confirmar_agendamento
-     * - profissionais Daiza e Marina
+     * - profissionais Mysael e Outro
      */
 
     const SUPABASE_URL = "https://uglhbnbylbyeivpsrwvg.supabase.co";
     const SUPABASE_KEY = "sb_publishable_jLcnt4fC899DcVrrB2SGZw_kWu3Br-A";
 
     const numerosProfissionais = {
-        Daiza: "5521967369917",
-        Marina: "5521973514873"
+        Mysael: "5521976437954",
+        
     };
 
     const headers = {
@@ -1055,6 +1420,11 @@
 
         serviceSubtitle: document.getElementById("serviceSubtitle"),
         service: document.getElementById("servicoSelecionado"),
+        serviceCards: document.getElementById("serviceCards"),
+
+        scheduleServiceName: document.getElementById("scheduleServiceName"),
+        scheduleServicePrice: document.getElementById("scheduleServicePrice"),
+        scheduleServiceDuration: document.getElementById("scheduleServiceDuration"),
 
         loadingSchedule: document.getElementById("loadingSchedule"),
         scheduleEmpty: document.getElementById("scheduleEmpty"),
@@ -1318,15 +1688,77 @@
 
                 option.value = JSON.stringify({
                     nome: servico.nome || "",
-                    preco
+                    preco,
+                    duracao: servico.duracao_minutos || 30
                 });
 
-                option.textContent =
-                    servico.consultar_valor
-                        ? `${servico.nome} — Consulte o valor`
-                        : `${servico.nome} — ${formatarPreco(servico.preco)}`;
+                option.textContent = servico.nome || "";
+
+                const card = document.createElement("article");
+                card.className = "service-card";
+
+                // Cada serviço procura sua própria foto em images/servicos.
+                const imagensServicos = {
+                    "corte simples": "corte-simples.jpg",
+                    "corte disfarçado": "corte-disfarcado.jpg",
+                    "corte tesoura": "corte-tesoura.jpg",
+                    "corte c/ barba": "corte-barba.jpg",
+                    "corte c/ cavanhaque": "corte-cavanhaque.jpg",
+                    "corte sobrancelha e bigode": "corte-sobrancelha-bigode.jpg",
+                    "corte c/ tinta preta": "corte-tinta-preta.jpg",
+                    "corte c/ reflexo": "corte-reflexo.jpg",
+                    "corte c/ nevou": "corte-nevou.jpg",
+                    "corte c/ colorimetria": "corte-colorimetria.jpg",
+                    "hidratação": "hidratacao.jpg",
+                    "limpeza de pele": "limpeza-de-pele.jpg",
+                    "limpeza nasal": "limpeza-nasal.jpg",
+                    "sobrancelha": "sobrancelha.jpg"
+                };
+                const chaveServico = (servico.nome || "").trim().toLocaleLowerCase("pt-BR");
+
+                const foto = document.createElement("img");
+                foto.className = "service-card-image";
+                foto.alt = `Foto de ${servico.nome || "serviço"}`;
+                foto.src = `images/servicos/${imagensServicos[chaveServico] || "foto-pendente.jpg"}`;
+                foto.addEventListener("error", () => {
+                    foto.remove();
+                }, { once: true });
+
+                const info = document.createElement("div");
+                info.className = "service-card-info";
+
+                const nome = document.createElement("h3");
+                nome.textContent = servico.nome || "";
+
+                const valor = document.createElement("p");
+                valor.className = "service-card-price";
+                valor.textContent = servico.consultar_valor
+                    ? "Consulte o valor"
+                    : formatarPreco(servico.preco);
+
+                const duracao = document.createElement("p");
+                duracao.className = "service-card-duration";
+                duracao.textContent = `Aproximadamente ${servico.duracao_minutos || 30} min.`;
+
+                const botao = document.createElement("button");
+                botao.type = "button";
+                botao.className = "service-card-button";
+                botao.textContent = "Agendar";
+
+                botao.addEventListener("click", () => {
+                    el.service.value = option.value;
+                    el.service.dispatchEvent(new Event("change", { bubbles: true }));
+                });
+
+                info.appendChild(nome);
+                info.appendChild(valor);
+                info.appendChild(duracao);
+                card.appendChild(foto);
+                card.appendChild(info);
+                card.appendChild(botao);
 
                 el.service.appendChild(option);
+                el.serviceCards.appendChild(card);
             });
 
             el.service.disabled = false;
@@ -1367,12 +1799,17 @@
         el.times.innerHTML = "";
 
         try {
-            const url =
-                `${SUPABASE_URL}/rest/v1/horarios_livres` +
-                `?profissional=eq.${encodeURIComponent(state.profissional)}` +
-                `&order=data.asc,hora.asc`;
-
-            const response = await fetch(url, { headers });
+            const response = await fetch(
+                `${SUPABASE_URL}/rest/v1/rpc/horarios_disponiveis`,
+                {
+                    method: "POST",
+                    headers,
+                    body: JSON.stringify({
+                        p_profissional: state.profissional,
+                        p_servico: state.servico.nome
+                    })
+                }
+            );
 
             if (!response.ok) {
                 throw new Error(await lerErro(response));
@@ -1450,6 +1887,10 @@
 
     function selecionarData(data) {
         state.data = data;
+        if (state.servico) {
+            el.scheduleServicePrice.textContent =
+                formatarPreco(calcularPrecoServico(state.servico, data));
+        }
         state.hora = "";
         state.idHorario = "";
 
@@ -1504,7 +1945,19 @@
             el.times.appendChild(button);
         });
     }
+    function calcularPrecoServico(servico, data) {
+        if (!servico || !data) return servico?.preco;
 
+        const nomeServico = (servico.nome || "").trim().toLowerCase();
+        const [ano, mes, dia] = data.split("-").map(Number);
+        const diaSemana = new Date(ano, mes - 1, dia).getDay();
+
+        if (nomeServico === "corte disfarçado" && diaSemana >= 1 && diaSemana <= 4) {
+            return 35;
+    }
+
+    return servico.preco;
+}
     function atualizarResumo() {
         if (!state.servico || !state.data || !state.hora) {
             el.summary.classList.add("hidden");
@@ -1515,7 +1968,7 @@
         el.summaryService.textContent = state.servico.nome;
         el.summaryDate.textContent = formatarDataLonga(state.data);
         el.summaryTime.textContent = state.hora;
-        el.summaryPrice.textContent = formatarPreco(state.servico.preco);
+        el.summaryPrice.textContent = formatarPreco(calcularPrecoServico(state.servico, state.data));
 
         el.summary.classList.remove("hidden");
     }
@@ -1567,14 +2020,14 @@
 
         return (
             `Olá, ${state.profissional}! ✨\n\n` +
-            `Meu agendamento no *D&M Estúdio* foi realizado com sucesso.\n\n` +
+            `Meu agendamento na *Barbearia Detalhe* foi realizado com sucesso.\n\n` +
             `*Detalhes da reserva:*\n` +
             `👤 Cliente: ${nomeCliente}\n` +
             `💇 Serviço: ${state.servico.nome}\n` +
             `📅 Data: ${formatarData(state.data)}\n` +
             `⏰ Horário: ${state.hora}\n` +
             `💳 Valor: ${valor}\n\n` +
-            `Até breve! ❤️`
+            `Até breve! 📏`
         );
     }
 
@@ -1620,7 +2073,7 @@
                         p_preco:
                             state.servico.preco === "CONSULTAR"
                                 ? null
-                                : state.servico.preco,
+                                : calcularPrecoServico(state.servico, state.data),
                         p_data: state.data,
                         p_hora: state.hora,
                         p_id_horario: state.idHorario,
@@ -1700,12 +2153,20 @@
             selecionarProfissional(button.dataset.profissional);
         });
     });
+    selecionarProfissional("Mysael");
 
     el.service.addEventListener("change", () => {
         if (!el.service.value) return;
 
         try {
             state.servico = JSON.parse(el.service.value);
+    el.scheduleServiceName.textContent = state.servico.nome;
+
+    el.scheduleServicePrice.textContent =
+    formatarPreco(calcularPrecoServico(state.servico, new Date().toISOString().slice(0, 10)));
+
+    el.scheduleServiceDuration.textContent =
+    `${state.servico.duracao || 30} minutos`;        
         } catch {
             state.servico = null;
             mostrarToast(
@@ -1769,5 +2230,7 @@
 
     atualizarProgresso();
 </script>
+
+
 </body>
 </html>

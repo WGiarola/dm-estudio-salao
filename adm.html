@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>D&M Estúdio — Painel Administrativo</title>
+<title>Barbearia Detalhe — Painel Administrativo</title>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
-:root{--bg:#0b0b0c;--card:#121214;--card2:#18181b;--border:#29292d;--text:#f4f3ef;--muted:#96969b;--gold:#d2bd91;--green:#25d366;--red:#ff5a5f;--shadow:0 20px 60px #0008}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 100% 0,#d2bd9110,transparent 28%),var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.hidden{display:none!important}.login{min-height:100vh;display:grid;place-items:center;padding:20px}.login-card{width:min(410px,100%);background:var(--card);border:1px solid var(--border);border-radius:22px;padding:36px;box-shadow:var(--shadow)}.brand{text-align:center;margin-bottom:28px}.brand b{font-size:29px;letter-spacing:7px;font-weight:400;color:var(--gold)}.brand small{display:block;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-top:8px;font-size:9px}.field{display:grid;gap:7px;margin:0 0 15px}.field label{font-size:11px;color:var(--muted)}input,select{width:100%;background:var(--card2);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:12px;outline:0}input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d2bd9112}.primary{width:100%;border:0;border-radius:10px;background:var(--text);color:#0b0b0c;padding:13px;font-weight:800}.primary:hover{background:var(--gold)}.error{min-height:18px;color:var(--red);font-size:12px;text-align:center}.app{min-height:100vh;display:grid;grid-template-columns:245px 1fr}.sidebar{position:sticky;top:0;height:100vh;background:#0d0d0ef5;border-right:1px solid var(--border);padding:22px 15px;display:flex;flex-direction:column;z-index:30}.side-brand{padding:7px 10px 23px;border-bottom:1px solid var(--border);margin-bottom:17px}.side-brand b{display:block;color:var(--gold);font-weight:400;letter-spacing:3px}.side-brand span{display:block;color:var(--muted);font-size:9px;letter-spacing:1.5px;margin-top:6px}.nav{display:grid;gap:5px}.nav button{background:transparent;border:1px solid transparent;color:var(--muted);text-align:left;padding:12px;border-radius:10px}.nav button:hover,.nav button.active{background:var(--card2);border-color:var(--border);color:var(--text)}.nav button.active{box-shadow:inset 3px 0 var(--gold)}.side-bottom{margin-top:auto;border-top:1px solid var(--border);padding-top:15px}.side-bottom label{font-size:9px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}.side-bottom select{margin:7px 0 9px}.logout{width:100%;padding:10px;border:1px solid var(--border);border-radius:9px;background:transparent;color:var(--muted)}.main{padding:28px;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:25px}.top h1{margin:0;font-size:24px;font-weight:500}.top p{margin:6px 0 0;color:var(--muted);font-size:12px}.mobile{display:none;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:8px}.section{display:none}.section.active{display:block}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:16px}.stat,.card{background:var(--card);border:1px solid var(--border);border-radius:15px}.stat{padding:18px;min-height:112px}.stat span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}.stat b{display:block;margin-top:17px;font-size:25px}.dashgrid,.formgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.formgrid{grid-template-columns:320px 1fr}.card{padding:19px}.card-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:15px}.card-head h2{margin:0;font-size:14px}.card-head span{color:var(--muted);font-size:11px}.next{display:grid;grid-template-columns:85px 1fr auto;gap:14px;align-items:center;background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:14px}.next-date{border-right:1px solid var(--border);padding-right:13px}.next-date b{font-size:19px}.next-date small{display:block;color:var(--muted);margin-top:4px}.next-info b{display:block}.next-info span{display:block;color:var(--muted);font-size:11px;margin-top:5px}.wa{display:inline-flex;color:var(--green);background:#25d36615;border:1px solid #25d36655;border-radius:8px;padding:8px 10px;text-decoration:none;font-size:10px;white-space:nowrap}.quick{display:grid}.quick div{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding:11px 0;font-size:12px}.quick div:last-child{border-bottom:0}.quick span{color:var(--muted)}.form-card{position:sticky;top:20px}.form-card h2{margin:0 0 17px;font-size:15px}.check{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:11px;margin:0 0 16px}.check input{width:auto;accent-color:var(--gold)}.toolbar{display:flex;gap:9px;margin-bottom:13px}.toolbar input:first-child{flex:1}.toolbar input:last-child{max-width:180px}.table-wrap{overflow:auto;border:1px solid var(--border);border-radius:11px}table{width:100%;border-collapse:collapse;min-width:650px}th,td{padding:13px;border-bottom:1px solid var(--border);font-size:11px;text-align:left}th{color:var(--muted);background:var(--card2);font-size:9px;text-transform:uppercase;letter-spacing:1px}tr:last-child td{border-bottom:0}.muted{color:var(--muted)}.actions{display:flex;gap:6px;justify-content:flex-end}.danger,.secondary{border-radius:8px;padding:7px 9px;font-size:10px}.danger{background:#ff5a5f15;border:1px solid #ff5a5f55;color:var(--red)}.secondary{background:var(--card2);border:1px solid var(--border);color:var(--text)}.empty{text-align:center;color:var(--muted);padding:25px}.toast{position:fixed;right:20px;bottom:20px;width:min(370px,calc(100vw - 40px));background:#19191b;border:1px solid var(--border);border-radius:12px;padding:13px 15px;box-shadow:var(--shadow);opacity:0;transform:translateY(15px);pointer-events:none;transition:.25s;z-index:100}.toast.show{opacity:1;transform:none}.toast.success{border-color:#25d36666}.toast.error{border-color:#ff5a5f66}.toast.warning{border-color:#d2bd9166}.toast b{font-size:11px}.toast span{display:block;color:var(--muted);font-size:11px;margin-top:3px}.modal{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:20px;z-index:90;backdrop-filter:blur(5px)}.modal-box{width:min(430px,100%);background:var(--card);border:1px solid var(--border);border-radius:17px;padding:23px;box-shadow:var(--shadow)}.modal-box h3{margin:0 0 8px;font-size:16px}.modal-box p{margin:0;color:var(--muted);font-size:12px;line-height:1.55}.modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:20px}.modal-actions button{padding:11px;border-radius:9px;font-weight:700}.modal-cancel{background:transparent;border:1px solid var(--border);color:var(--text)}.modal-confirm{background:var(--red);border:0;color:#fff}@media(max-width:1050px){.stats{grid-template-columns:repeat(2,1fr)}.dashgrid,.formgrid{grid-template-columns:1fr}.form-card{position:static}}@media(max-width:760px){.app{grid-template-columns:1fr}.sidebar{position:fixed;left:-270px;width:255px;transition:.2s}.sidebar.open{left:0}.mobile{display:block}.main{padding:18px}.next{grid-template-columns:1fr}.next-date{border-right:0;border-bottom:1px solid var(--border);padding:0 0 10px}.toolbar{flex-direction:column}.toolbar input:last-child{max-width:none}}@media(max-width:470px){.stats{grid-template-columns:1fr}.login-card{padding:27px}}
+:root{--bg:#0b0b0c;--card:#121214;--card2:#18181b;--border:#29292d;--text:#f4f3ef;--muted:#96969b;--gold:#B7ff00;--green:#25d366;--red:#ff5a5f;--shadow:0 20px 60px #0008}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 100% 0,#d2bd9110,transparent 28%),var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.hidden{display:none!important}.login{min-height:100vh;display:grid;place-items:center;padding:20px}.login-card{width:min(410px,100%);background:var(--card);border:1px solid var(--border);border-radius:22px;padding:36px;box-shadow:var(--shadow)}.brand{text-align:center;margin-bottom:28px}.brand b{font-size:29px;letter-spacing:7px;font-weight:400;color:var(--gold)}.brand small{display:block;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-top:8px;font-size:9px}.field{display:grid;gap:7px;margin:0 0 15px}.field label{font-size:11px;color:var(--muted)}input,select{width:100%;background:var(--card2);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:12px;outline:0}input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d2bd9112}.primary{width:100%;border:0;border-radius:10px;background:var(--text);color:#0b0b0c;padding:13px;font-weight:800}.primary:hover{background:var(--gold)}.error{min-height:18px;color:var(--red);font-size:12px;text-align:center}.app{min-height:100vh;display:grid;grid-template-columns:245px 1fr}.sidebar{position:sticky;top:0;height:100vh;background:#0d0d0ef5;border-right:1px solid var(--border);padding:22px 15px;display:flex;flex-direction:column;z-index:30}.side-brand{padding:7px 10px 23px;border-bottom:1px solid var(--border);margin-bottom:17px}.side-brand b{display:block;color:var(--gold);font-weight:400;letter-spacing:3px}.side-brand span{display:block;color:var(--muted);font-size:9px;letter-spacing:1.5px;margin-top:6px}.nav{display:grid;gap:5px}.nav button{background:transparent;border:1px solid transparent;color:var(--muted);text-align:left;padding:12px;border-radius:10px}.nav button:hover,.nav button.active{background:var(--card2);border-color:var(--border);color:var(--text)}.nav button.active{box-shadow:inset 3px 0 var(--gold)}.side-bottom{margin-top:auto;border-top:1px solid var(--border);padding-top:15px}.side-bottom label{font-size:9px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}.side-bottom select{margin:7px 0 9px}.logout{width:100%;padding:10px;border:1px solid var(--border);border-radius:9px;background:transparent;color:var(--muted)}.main{padding:28px;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:25px}.top h1{margin:0;font-size:24px;font-weight:500}.top p{margin:6px 0 0;color:var(--muted);font-size:12px}.mobile{display:none;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:8px}.section{display:none}.section.active{display:block}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:16px}.stat,.card{background:var(--card);border:1px solid var(--border);border-radius:15px}.stat{padding:18px;min-height:112px}.stat span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}.stat b{display:block;margin-top:17px;font-size:25px}.dashgrid,.formgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.formgrid{grid-template-columns:320px 1fr}.card{padding:19px}.card-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:15px}.card-head h2{margin:0;font-size:14px}.card-head span{color:var(--muted);font-size:11px}.next{display:grid;grid-template-columns:85px 1fr auto;gap:14px;align-items:center;background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:14px}.next-date{border-right:1px solid var(--border);padding-right:13px}.next-date b{font-size:19px}.next-date small{display:block;color:var(--muted);margin-top:4px}.next-info b{display:block}.next-info span{display:block;color:var(--muted);font-size:11px;margin-top:5px}.wa{display:inline-flex;color:var(--green);background:#25d36615;border:1px solid #25d36655;border-radius:8px;padding:8px 10px;text-decoration:none;font-size:10px;white-space:nowrap}.quick{display:grid}.quick div{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding:11px 0;font-size:12px}.quick div:last-child{border-bottom:0}.quick span{color:var(--muted)}.form-card{position:sticky;top:20px}.form-card h2{margin:0 0 17px;font-size:15px}.check{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:11px;margin:0 0 16px}.check input{width:auto;accent-color:var(--gold)}.toolbar{display:flex;gap:9px;margin-bottom:13px}.toolbar input:first-child{flex:1}.toolbar input:last-child{max-width:180px}.table-wrap{overflow:auto;border:1px solid var(--border);border-radius:11px}table{width:100%;border-collapse:collapse;min-width:650px}th,td{padding:13px;border-bottom:1px solid var(--border);font-size:11px;text-align:left}th{color:var(--muted);background:var(--card2);font-size:9px;text-transform:uppercase;letter-spacing:1px}tr:last-child td{border-bottom:0}.muted{color:var(--muted)}.actions{display:flex;gap:6px;justify-content:flex-end}.danger,.secondary{border-radius:8px;padding:7px 9px;font-size:10px}.danger{background:#ff5a5f15;border:1px solid #ff5a5f55;color:var(--red)}.secondary{background:var(--card2);border:1px solid var(--border);color:var(--text)}.empty{text-align:center;color:var(--muted);padding:25px}.toast{position:fixed;right:20px;bottom:20px;width:min(370px,calc(100vw - 40px));background:#19191b;border:1px solid var(--border);border-radius:12px;padding:13px 15px;box-shadow:var(--shadow);opacity:0;transform:translateY(15px);pointer-events:none;transition:.25s;z-index:100}.toast.show{opacity:1;transform:none}.toast.success{border-color:#25d36666}.toast.error{border-color:#ff5a5f66}.toast.warning{border-color:#d2bd9166}.toast b{font-size:11px}.toast span{display:block;color:var(--muted);font-size:11px;margin-top:3px}.modal{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:20px;z-index:90;backdrop-filter:blur(5px)}.modal-box{width:min(430px,100%);background:var(--card);border:1px solid var(--border);border-radius:17px;padding:23px;box-shadow:var(--shadow)}.modal-box h3{margin:0 0 8px;font-size:16px}.modal-box p{margin:0;color:var(--muted);font-size:12px;line-height:1.55}.modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:20px}.modal-actions button{padding:11px;border-radius:9px;font-weight:700}.modal-cancel{background:transparent;border:1px solid var(--border);color:var(--text)}.modal-confirm{background:var(--red);border:0;color:#fff}@media(max-width:1050px){.stats{grid-template-columns:repeat(2,1fr)}.dashgrid,.formgrid{grid-template-columns:1fr}.form-card{position:static}}@media(max-width:760px){.app{grid-template-columns:1fr}.sidebar{position:fixed;left:-270px;width:255px;transition:.2s}.sidebar.open{left:0}.mobile{display:block}.main{padding:18px}.next{grid-template-columns:1fr}.next-date{border-right:0;border-bottom:1px solid var(--border);padding:0 0 10px}.toolbar{flex-direction:column}.toolbar input:last-child{max-width:none}}@media(max-width:470px){.stats{grid-template-columns:1fr}.login-card{padding:27px}}
 
 /* =========================================================
-   PRÓXIMO ATENDIMENTO — D&M ESTÚDIO
+   PRÓXIMO ATENDIMENTO — Barbearia DETALHE
    ========================================================= */
 
 .next-appointment {
@@ -161,7 +161,7 @@
 <body>
 <section id="telaLogin" class="login">
   <div class="login-card">
-    <div class="brand"><b>D&amp;M</b><small>Painel administrativo</small></div>
+    <div class="brand"><b>DETALHE</b><small>Painel administrativo</small></div>
     <form id="formLogin">
       <div class="field"><label for="loginEmail">E-mail</label><input id="loginEmail" type="email" autocomplete="username" placeholder="seu@email.com" required></div>
       <div class="field"><label for="loginSenha">Senha</label><input id="loginSenha" type="password" autocomplete="current-password" placeholder="Sua senha" required></div>
@@ -177,7 +177,7 @@
 
 <div id="app" class="app hidden">
   <aside id="sidebar" class="sidebar">
-    <div class="side-brand"><b>D&amp;M ESTÚDIO</b><span>GESTÃO ADMINISTRATIVA</span></div>
+    <div class="side-brand"><b>Barbearia Detalhe</b><span>GESTÃO ADMINISTRATIVA</span></div>
     <nav class="nav">
       <button class="active" data-section="dashboard">Dashboard</button>
       <button data-section="agendamentos">Agendamentos</button>
@@ -186,14 +186,14 @@
     </nav>
     <div class="side-bottom">
       <label>Agenda atual</label>
-      <select id="profissionalSelect"><option>Daiza</option><option>Marina</option></select>
+      <select id="profissionalSelect"><option>Mysael</option></select>
       <button id="btnLogout" class="logout" type="button">Sair</button>
     </div>
   </aside>
 
   <main class="main">
     <header class="top">
-      <div style="display:flex;gap:10px;align-items:flex-start"><button id="btnMobile" class="mobile">☰</button><div><h1 id="titulo">Dashboard</h1><p id="subtitulo">Visão geral da agenda da <strong>Daiza</strong>.</p></div></div>
+      <div style="display:flex;gap:10px;align-items:flex-start"><button id="btnMobile" class="mobile">☰</button><div><h1 id="titulo">Dashboard</h1><p id="subtitulo">Visão geral da agenda do <strong>Mysael</strong>.</p></div></div>
       <span id="status" class="muted">Online</span>
     </header>
 
@@ -205,7 +205,7 @@
         <div class="stat"><span>Serviços</span><b id="dashServicos">0</b></div>
       </div>
       <div class="dashgrid">
-        <article class="card"><div class="card-head"><h2>Próximo atendimento</h2><span id="dashProfissional">Daiza</span></div><div id="proximo"></div></article>
+        <article class="card"><div class="card-head"><h2>Próximo atendimento</h2><span id="dashProfissional">Mysael</span></div><div id="proximo"></div></article>
         <article class="card"><div class="card-head"><h2>Resumo rápido</h2><span>Hoje</span></div><div id="resumo" class="quick"></div></article>
       </div>
     </section>
@@ -222,10 +222,14 @@
         <article class="card form-card"><h2>Novo serviço</h2><form id="formServico">
           <div class="field"><label>Nome do serviço</label><input id="nomeServico" required placeholder="Ex.: Escova"></div>
           <div class="field"><label>Valor</label><input id="precoServico" type="number" min="0" step="0.01" placeholder="0,00"></div>
+    <div class="field">
+        <label>Duração (minutos)</label>
+        <input id="duracaoServico" type="number" min="5" step="5" placeholder="Ex.: 30" required>
+    </div>
           <label class="check"><input id="consultarValor" type="checkbox"> Consultar valor (sem preço fixo)</label>
           <button id="btnServico" class="primary" type="submit">Cadastrar serviço</button>
         </form></article>
-        <article class="card"><div class="card-head"><div><h2>Serviços cadastrados</h2><span id="contadorServicos">0 serviços</span></div></div><div class="table-wrap"><table><thead><tr><th>Serviço</th><th>Valor</th><th>Ações</th></tr></thead><tbody id="tabelaServicos"></tbody></table></div></article>
+        <article class="card"><div class="card-head"><div><h2>Serviços cadastrados</h2><span id="contadorServicos">0 serviços</span></div></div><div class="table-wrap"><table><thead><tr><th>Serviço</th><th>Valor</th><th>Duração</th><th>Ações</th></tr></thead><tbody id="tabelaServicos"></tbody></table></div></article>
       </div>
     </section>
 
@@ -249,9 +253,9 @@
 const SUPABASE_URL="https://uglhbnbylbyeivpsrwvg.supabase.co";
 const SUPABASE_KEY="sb_publishable_jLcnt4fC899DcVrrB2SGZw_kWu3Br-A";
 const supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
-let profissionalAtual="Daiza",secaoAtual="dashboard",cache={servicos:[],horarios:[],agendamentos:[]},toastTimer=null,confirmResolve=null;
+let profissionalAtual="Mysael",secaoAtual="dashboard",cache={servicos:[],horarios:[],agendamentos:[]},toastTimer=null,confirmResolve=null;
 const $=id=>document.getElementById(id);
-const e={login:$('telaLogin'),app:$('app'),formLogin:$('formLogin'),email:$('loginEmail'),senha:$('loginSenha'),loginBtn:$('btnLogin'),loginErro:$('erroLogin'),sidebar:$('sidebar'),mobile:$('btnMobile'),logout:$('btnLogout'),prof:$('profissionalSelect'),titulo:$('titulo'),sub:$('subtitulo'),status:$('status'),dashProx:$('dashProximo'),dashAg:$('dashAgendamentos'),dashHor:$('dashHorarios'),dashServ:$('dashServicos'),dashProf:$('dashProfissional'),proximo:$('proximo'),resumo:$('resumo'),busca:$('busca'),filtro:$('filtroData'),tabAg:$('tabelaAgendamentos'),formServ:$('formServico'),nomeServ:$('nomeServico'),preco:$('precoServico'),consultar:$('consultarValor'),btnServ:$('btnServico'),tabServ:$('tabelaServicos'),contServ:$('contadorServicos'),formHor:$('formHorario'),data:$('dataAgenda'),hora:$('horaAgenda'),btnHor:$('btnHorario'),tabHor:$('tabelaHorarios'),contHor:$('contadorHorarios'),toast:$('toast'),toastT:$('toastTitulo'),toastM:$('toastMensagem'),modal:$('modal'),modalT:$('modalTitulo'),modalM:$('modalMensagem'),modalC:$('modalCancelar'),modalOK:$('modalConfirmar')};
+const e={login:$('telaLogin'),app:$('app'),formLogin:$('formLogin'),email:$('loginEmail'),senha:$('loginSenha'),loginBtn:$('btnLogin'),loginErro:$('erroLogin'),sidebar:$('sidebar'),mobile:$('btnMobile'),logout:$('btnLogout'),prof:$('profissionalSelect'),titulo:$('titulo'),sub:$('subtitulo'),status:$('status'),dashProx:$('dashProximo'),dashAg:$('dashAgendamentos'),dashHor:$('dashHorarios'),dashServ:$('dashServicos'),dashProf:$('dashProfissional'),proximo:$('proximo'),resumo:$('resumo'),busca:$('busca'),filtro:$('filtroData'),tabAg:$('tabelaAgendamentos'),formServ:$('formServico'),nomeServ:$('nomeServico'),preco:$('precoServico'),duracao:$('duracaoServico'),consultar:$('consultarValor'),btnServ:$('btnServico'),tabServ:$('tabelaServicos'),contServ:$('contadorServicos'),formHor:$('formHorario'),data:$('dataAgenda'),hora:$('horaAgenda'),btnHor:$('btnHorario'),tabHor:$('tabelaHorarios'),contHor:$('contadorHorarios'),toast:$('toast'),toastT:$('toastTitulo'),toastM:$('toastMensagem'),modal:$('modal'),modalT:$('modalTitulo'),modalM:$('modalMensagem'),modalC:$('modalCancelar'),modalOK:$('modalConfirmar')};
 function esc(v){return String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;')}
 function dataBR(v){if(!v)return'--/--/----';let p=String(v).split('-');return p.length===3?`${p[2]}/${p[1]}/${p[0]}`:v}
 function hora(v){return v?String(v).slice(0,5):'--:--'}
@@ -259,7 +263,7 @@ function moeda(v){let n=Number(v);return Number.isFinite(n)?n.toLocaleString('pt
 function dt(a){if(!a?.data||!a?.hora)return null;let d=new Date(`${a.data}T${String(a.hora).slice(0,8)}`);return Number.isNaN(d.getTime())?null:d}
 function ordenar(a){return [...a].sort((x,y)=>(dt(x)?.getTime()??Infinity)-(dt(y)?.getTime()??Infinity))}
 function tel(v){let n=String(v??'').replace(/\D/g,'');return n?(n.startsWith('55')?n:'55'+n):''}
-function wa(a){let n=tel(a.whatsapp);if(!n)return null;let m=`Olá ${a.cliente||''}, tudo bem? Estou entrando em contato sobre seu agendamento no D&M Estúdio.`;return `https://wa.me/${n}?text=${encodeURIComponent(m)}`}
+function wa(a){let n=tel(a.whatsapp);if(!n)return null;let m=`Olá ${a.cliente||''}, tudo bem? Estou entrando em contato sobre seu agendamento na Barbearia Detalhe.`;return `https://wa.me/${n}?text=${encodeURIComponent(m)}`}
 function toast(msg,type='success',title){clearTimeout(toastTimer);e.toastT.textContent=title||({success:'Tudo certo',error:'Atenção',warning:'Aviso'}[type]||'Aviso');e.toastM.textContent=msg;e.toast.className=`toast ${type}`;requestAnimationFrame(()=>e.toast.classList.add('show'));toastTimer=setTimeout(()=>e.toast.classList.remove('show'),3200)}
 function confirmar(msg,title='Confirmar ação',ok='Confirmar'){return new Promise(resolve=>{confirmResolve=resolve;e.modalT.textContent=title;e.modalM.textContent=msg;e.modalOK.textContent=ok;e.modal.classList.remove('hidden')})}
 function fechaConfirm(v){e.modal.classList.add('hidden');if(confirmResolve){let r=confirmResolve;confirmResolve=null;r(v)}}
@@ -302,7 +306,8 @@ async function listarServicos() {
     const { data, error } = await supabaseClient
         .from('servicos')
         .select('*')
-        .eq('profissional', profissionalAtual);
+        .eq('profissional', profissionalAtual)
+        .order('id', { ascending: true });
 
     if (error) {
         console.error(error);
@@ -346,6 +351,10 @@ async function listarServicos() {
                 )}
             </td>
 
+            <td class="muted">
+                ${esc(s.duracao_minutos || 30)} min
+            </td>
+
             <td>
                 <div class="actions">
 
@@ -379,6 +388,7 @@ async function cadastrarServico(ev) {
 
     const nome = e.nomeServ.value.trim();
     const consulta = e.consultar.checked;
+    const duracao = Number(e.duracao.value);
     const preco = consulta
         ? null
         : Number.parseFloat(e.preco.value);
@@ -398,7 +408,10 @@ async function cadastrarServico(ev) {
         );
         return;
     }
-
+    if (!Number.isInteger(duracao) || duracao <= 0) {
+    toast('Informe uma duração válida em minutos.', 'warning');
+    return;
+}
     e.btnServ.disabled = true;
 
     try {
@@ -416,6 +429,7 @@ async function cadastrarServico(ev) {
                 .update({
                     nome,
                     preco,
+                    duracao_minutos: duracao,
                     consultar_valor: consulta
                 })
                 .eq('id', servicoEditandoId)
@@ -453,6 +467,7 @@ async function cadastrarServico(ev) {
             .insert([{
                 nome,
                 preco,
+                duracao_minutos: duracao,
                 consultar_valor: consulta,
                 profissional: profissionalAtual
             }]);
@@ -506,6 +521,8 @@ function editarServico(id) {
 
     e.nomeServ.value = servico.nome || '';
 
+    e.duracao.value = servico.duracao_minutos || 30;
+
     e.consultar.checked = Boolean(servico.consultar_valor);
 
     e.preco.disabled = Boolean(servico.consultar_valor);
@@ -558,6 +575,7 @@ async function listarHorarios() {
         .from('horarios_livres')
         .select('*')
         .eq('profissional', profissionalAtual);
+
 
     console.log("HORÁRIOS VINDOS DO SUPABASE:", data);
     console.log("ERRO:", error);
@@ -714,8 +732,40 @@ async function liberarHorario(ev) {
 }
 async function excluirHorario(id){let h=cache.horarios.find(x=>String(x.id)===String(id));if(!h)return;if(!await confirmar(`Excluir o horário de ${dataBR(h.data)} às ${hora(h.hora)}?`,'Excluir horário','Excluir'))return;let{error}=await supabaseClient.from('horarios_livres').delete().eq('id',id);if(error){console.error(error);toast('Não foi possível excluir o horário.','error');return}toast('Horário excluído com sucesso.');await atualizar()}
 async function listarAgendamentos(){let{data,error}=await supabaseClient.from('agendamentos').select('*').eq('profissional',profissionalAtual);if(error){console.error(error);toast('Não foi possível carregar os agendamentos.','error');return}cache.agendamentos=ordenar(data||[]);e.dashAg.textContent=cache.agendamentos.length;renderAgendamentos();renderDashboard()}
-function renderAgendamentos(){let q=e.busca.value.trim().toLowerCase(),f=e.filtro.value;let lista=cache.agendamentos.filter(a=>{let t=`${a.cliente||''} ${a.servico||''} ${a.whatsapp||''}`.toLowerCase();return(!q||t.includes(q))&&(!f||a.data===f)});e.tabAg.innerHTML='';if(!lista.length){e.tabAg.innerHTML='<tr><td colspan="6" class="empty">Nenhum agendamento encontrado.</td></tr>';return}lista.forEach(a=>{let tr=document.createElement('tr'),link=wa(a);tr.innerHTML=`<td><strong>${esc(a.cliente||'Cliente')}</strong></td><td>${esc(dataBR(a.data))}</td><td><strong>${esc(hora(a.hora))}</strong></td><td>${esc(a.servico||'—')}</td><td class="muted">${esc(a.whatsapp||'—')}</td><td><div class="actions">${link?`<a class="wa" href="${esc(link)}" target="_blank" rel="noopener noreferrer">WhatsApp</a>`:''}<button class="danger" data-act="agendamento" data-id="${esc(a.id)}">Cancelar</button></div></td>`;e.tabAg.appendChild(tr)})}
-async function cancelarAgendamento(id){let a=cache.agendamentos.find(x=>String(x.id)===String(id));if(!a)return;if(!await confirmar(`O agendamento de ${a.cliente||'cliente'} em ${dataBR(a.data)} às ${hora(a.hora)} será cancelado e o horário será devolvido.`,'Cancelar agendamento','Sim, cancelar'))return;e.status.textContent='Cancelando...';let devolvido=false;try{let{error}=await supabaseClient.from('horarios_livres').insert([{data:a.data,hora:a.hora,profissional:a.profissional,servico:a.servico}]);if(error)throw new Error('Não foi possível devolver o horário: '+error.message);devolvido=true;let{error:del}=await supabaseClient.from('agendamentos').delete().eq('id',a.id);if(del){if(devolvido)await supabaseClient.from('horarios_livres').delete().eq('data',a.data).eq('hora',a.hora).eq('profissional',a.profissional);throw new Error('Não foi possível cancelar o agendamento: '+del.message)}toast('Agendamento cancelado e horário devolvido.');await atualizar()}catch(err){console.error(err);toast(err.message||'Não foi possível cancelar o agendamento.','error')}finally{e.status.textContent='Online'}}
+function renderAgendamentos(){let q=e.busca.value.trim().toLowerCase(),f=e.filtro.value;let lista=cache.agendamentos.filter(a=>{let t=`${a.cliente||''} ${a.servico||''} ${a.whatsapp||''}`.toLowerCase();return(!q||t.includes(q))&&(!f||a.data===f)});e.tabAg.innerHTML='';if(!lista.length){e.tabAg.innerHTML='<tr><td colspan="6" class="empty">Nenhum agendamento encontrado.</td></tr>';return}lista.forEach(a=>{let tr=document.createElement('tr'),link=wa(a);tr.innerHTML=`<td><strong>${esc(a.cliente||'Cliente')}</strong></td><td>${esc(dataBR(a.data))}</td><td><strong>${esc(hora(a.hora))}</strong></td><td>${esc(a.servico||'—')}<br><small class="muted">${a.duracao_minutos ? esc(a.duracao_minutos)+' min' : 'Duração não informada'}</small></td><td class="muted">${esc(a.whatsapp||'—')}</td><td><div class="actions">${link?`<a class="wa" href="${esc(link)}" target="_blank" rel="noopener noreferrer">WhatsApp</a>`:''}<button class="danger" data-act="agendamento" data-id="${esc(a.id)}">Cancelar</button></div></td>`;e.tabAg.appendChild(tr)})}
+async function cancelarAgendamento(id) {
+    let a = cache.agendamentos.find(x => String(x.id) === String(id));
+    if (!a) return;
+
+    if (!await confirmar(
+        `O agendamento de ${a.cliente || 'cliente'} em ${dataBR(a.data)} às ${hora(a.hora)} será cancelado e o horário será devolvido.`,
+        'Cancelar agendamento',
+        'Sim, cancelar'
+    )) return;
+
+    e.status.textContent = 'Cancelando...';
+
+    try {
+        const { error } = await supabaseClient.rpc(
+            'cancelar_agendamento',
+            { p_id: a.id }
+        );
+
+        if (error) {
+            throw new Error(error.message);
+        }
+
+        toast('Agendamento cancelado e horário devolvido.');
+        await atualizar();
+
+    } catch (err) {
+        console.error(err);
+        toast(err.message || 'Não foi possível cancelar o agendamento.', 'error');
+
+    } finally {
+        e.status.textContent = 'Online';
+    }
+}
 
 function renderDashboard() {
     try {
